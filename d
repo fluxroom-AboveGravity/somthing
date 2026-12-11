@@ -206,7 +206,7 @@ Library.ThemePresets = {
     Coffee = preset({ 20, 16, 13 }, { 25, 20, 16 }, { 30, 24, 19 }, { 48, 39, 31 }, { 45, 36, 29 }, { 104, 82, 62 }, { 214, 170, 124 }, { 32, 22, 12 }, { 240, 230, 218 }, { 142, 124, 108 }),
 }
 
-Library.ThemeName = "Midnight"
+Library.ThemeName = "Rose"
 
 Library.Assets = {
     Shadow = "rbxassetid://6014261993",
@@ -214,7 +214,7 @@ Library.Assets = {
     Logo = "rbxassetid://103859712365480",
 }
 
-local LUCIDE_URL = "https://raw.githubusercontent.com/Footagesus/Icons/refs/heads/main/lucide/dist/Icons.lua"
+local LUCIDE_URL = "https://raw.githubusercontent.com/fluxroom-AboveGravity/somthing/refs/heads/main/local"
 local lucideSet = nil
 
 local function loadLucide()
